@@ -407,6 +407,7 @@ dependencies = [
     { name = "httpx" },
     { name = "langchain-anthropic" },
     { name = "langchain-core" },
+    { name = "langchain-google-genai" },
     { name = "managed-deepagents" },
 ]
 
@@ -415,6 +416,7 @@ requires-dist = [
     { name = "httpx" },
     { name = "langchain-anthropic", specifier = ">=1.5.1" },
     { name = "langchain-core", specifier = ">=1.5.3" },
+    { name = "langchain-google-genai" },
     { name = "managed-deepagents", specifier = ">=0.10.1" },
 ]
 

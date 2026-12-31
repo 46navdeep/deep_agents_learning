@@ -1,21 +1,33 @@
 {
-  "name": "TODO: your company's name",
+  "name": "TraceTurtle",
   "colors": {
-    "primary": "#TODO",
-    "accent": "#TODO",
-    "background": "#TODO",
-    "surface": "#TODO",
-    "text": "#TODO",
-    "muted": "#TODO"
+    "primary": "#0F4C45",
+    "accent": "#F2A541",
+    "background": "#F7F4EC",
+    "surface": "#FFFFFF",
+    "text": "#1C2826",
+    "muted": "#5E6B68"
   },
   "fonts": {
-    "heading": "TODO: a font name from Google Fonts",
-    "body": "TODO: a font name from Google Fonts"
+    "heading": "Space Grotesk",
+    "body": "Inter"
   },
   "formats": {
-    "social-card": [1200, 630],
-    "square": [1080, 1080],
-    "story": [1080, 1920],
-    "slide": [1920, 1080]
+    "social-card": [
+      1200,
+      630
+    ],
+    "square": [
+      1080,
+      1080
+    ],
+    "story": [
+      1080,
+      1920
+    ],
+    "slide": [
+      1920,
+      1080
+    ]
   }
 }
